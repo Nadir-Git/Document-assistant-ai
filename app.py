@@ -25,7 +25,7 @@ st.set_page_config(
 )
 
 EMBEDDING_MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
-DEFAULT_GROQ_MODEL = "openai/gpt-oss-20b"
+DEFAULT_GROQ_MODEL = "openai/gpt-oss-120b"
 SUPPORTED_EXTENSIONS = {".pdf", ".docx", ".txt", ".md"}
 
 st.title("📚 AI Document Assistant")
